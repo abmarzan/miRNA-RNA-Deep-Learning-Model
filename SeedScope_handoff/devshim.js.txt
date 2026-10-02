@@ -1,0 +1,21 @@
+// LOCAL TESTING ONLY (untracked, never committed): pretends a Pro account is signed in and serves the account data library
+// from the local real-data server (port 8999). Import it AFTER the page has loaded: await import('/seedscope/_devshim.js')
+const API = 'https://abmarzan-seedscope.hf.space';
+localStorage.setItem('ss-account-v1', JSON.stringify({ api: API, token: 'test', expiresAt: 9999999999999, user: { id: 'a'.repeat(40), name: 'Test', plan: 'beta', pro_features: true } }));
+if (!window.__devshim) {
+  window.__devshim = true;
+  const real = window.fetch.bind(window);
+  window.fetch = (u, o) => {
+    const s = String(u);
+    const base = API + '/account/data/';
+    if (s.startsWith(base)) {
+      const rest = s.slice(base.length);
+      const path = rest.startsWith('utr3') ? '/utr3' : rest.startsWith('mirnas') ? '/mirnas' : '/' + rest;
+      return real('http://127.0.0.1:8999' + path);
+    }
+    if (s.startsWith(API + '/account/tools/')) return real('http://127.0.0.1:8998' + s.slice(API.length), o);
+    if (s.startsWith(API + '/account/')) return Promise.resolve(new Response('{}', { status: 200, headers: { 'Content-Type': 'application/json' } }));
+    return real(u, o);
+  };
+}
+export default true;

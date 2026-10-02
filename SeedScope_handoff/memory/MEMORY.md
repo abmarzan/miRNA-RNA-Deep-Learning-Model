@@ -1,0 +1,5 @@
+- [SeedScope HF Space](seedscope-hf-space.md) — Space/bucket/secrets layout, private-repo GITHUB_TOKEN, LF upload gotcha
+- [SeedScope feedback, engines, CSP](seedscope-feedback-and-engines.md) — 3.12.7 live: feedback inbox, mirna2-first, enforcing CSP, pending items
+- [SeedScope Demo mode](seedscope-demo-mode.md) — switch + sample rows + Demo path, miR-122/HCV case, files, test recipe, status
+- [SeedScope presentation](seedscope-presentation.md) — 20-slide deck, build scripts, what is simulated or locally computed
+- [SeedScope sync status](seedscope-sync-status.md) — 2026-10-02 GitHub sync check, local-only items, transfer folder
