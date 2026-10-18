@@ -28,3 +28,6 @@ logs/
 
 # Ignore RNAfold graphical output
 rna.ps
+
+# Internal working notes and dev helpers for the web tool (kept locally, not part of the model repository)
+SeedScope_handoff/
