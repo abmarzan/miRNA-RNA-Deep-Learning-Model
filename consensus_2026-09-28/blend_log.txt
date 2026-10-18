@@ -1,0 +1,42 @@
+BLEND ANALYSIS — weight of the network in the consensus, by target type
+==============================================================================
+w (network)  human 3UTR   viral A   viral B
+       0.00      0.7822    0.5886    0.5855
+       0.05      0.7799    0.5915    0.5880
+       0.10      0.7793    0.5933    0.5878
+       0.15      0.7790    0.5948    0.5878
+       0.20      0.7785    0.5955    0.5876
+       0.25      0.7780    0.5967    0.5871
+       0.30      0.7777    0.5977    0.5867
+       0.35      0.7774    0.5983    0.5864
+       0.40      0.7771    0.5986    0.5860
+       0.45      0.7766    0.5988    0.5855
+       0.50      0.7760    0.5999    0.5850
+       0.55      0.7750    0.6006    0.5841
+       0.60      0.7738    0.6014    0.5836
+       0.65      0.7718    0.6025    0.5830
+       0.70      0.7689    0.6035    0.5824
+       0.75      0.7643    0.6056    0.5817
+       0.80      0.7553    0.6097    0.5811
+       0.85      0.7363    0.6177    0.5795
+       0.90      0.6937    0.6285    0.5742
+       0.95      0.6044    0.6420    0.5609
+       1.00      0.4775    0.6385    0.5408
+
+mRNA 3'UTR preset: w = 0.00 (best out-of-fold AUC on the human benchmark)
+Viral preset: leave-one-virus-out chose w in [0.05, 0.90], median 0.05
+  held-out tier B AUC (each virus scored with a w chosen without it): 0.5633
+  tier A AUC with w = 0.05 (tier A positives are a stricter subset of the literature): 0.5915
+  for reference, human 3'UTR out-of-fold AUC at w = 0.05: 0.7799
+
+Reading (written from the numbers above):
+  * Human 3′UTRs: the best weight is w = 0.00; every increase lowers AUC.
+  * Viral tier A (46 positives): AUC rises with network weight (peak at w = 0.95), but the
+    tier is small and its confidence intervals are wide.
+  * Viral tier B (205 positives): the best weight is w = 0.05; the network adds little.
+  * Choosing w per held-out virus was unstable (0.05-0.90) and scored 0.5633
+    on held-out viruses, below w = 0 (0.5855).
+  => The data do not justify a separate viral preset. The default keeps w = 0; users may choose
+     any weight in the app, with these curves shown next to the control.
+
+updated consensus_model.json

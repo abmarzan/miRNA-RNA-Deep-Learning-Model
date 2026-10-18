@@ -1,0 +1,53 @@
+file,text_checked,problem_terms_found
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig1_ISC_Final.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig1_ISC_Final.svg,True,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig1_ISC_Final.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig1_ISC_Final.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig2_ISC_Final.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig2_ISC_Final.svg,True,MAE; RMSE
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig2_ISC_Final.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig2_ISC_Final.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig3_ISC_Final.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig3_ISC_Final.svg,True,MAE; RMSE
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig3_ISC_Final.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig3_ISC_Final.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig4_ISC_Final.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig4_ISC_Final.svg,True,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig4_ISC_Final.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig4_ISC_Final.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig5_ISC_Final.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig5_ISC_Final.svg,True,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig5_ISC_Final.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Fig5_ISC_Final.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS1_Distribution_Alignment.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS1_Distribution_Alignment.svg,True,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS1_Distribution_Alignment.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS1_Distribution_Alignment.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS2_Tolerance_Accuracy.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS2_Tolerance_Accuracy.svg,True,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS2_Tolerance_Accuracy.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS2_Tolerance_Accuracy.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS3_TopK_Capture.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS3_TopK_Capture.svg,True,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS3_TopK_Capture.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS3_TopK_Capture.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS4_Empirical_Interval_Coverage.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS4_Empirical_Interval_Coverage.svg,True,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS4_Empirical_Interval_Coverage.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS4_Empirical_Interval_Coverage.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS5_Heteroscedasticity_Profile.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS5_Heteroscedasticity_Profile.svg,True,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS5_Heteroscedasticity_Profile.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS5_Heteroscedasticity_Profile.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS6_ROC_Curve.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS6_ROC_Curve.svg,True,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS6_ROC_Curve.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS6_ROC_Curve.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS7_PR_Curve.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS7_PR_Curve.svg,True,p = 0
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS7_PR_Curve.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\FigS7_PR_Curve.jpg,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Graphical_Abstract_ISC_Final.pdf,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Graphical_Abstract_ISC_Final.svg,True,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Graphical_Abstract_ISC_Final.png,False,none
+E:\1. Github\1. miRNA-RNA-Deep-Learning-Model\experiments\exp_001_initial_run\evaluation\figures_isc_final_v5_2_2\Graphical_Abstract_ISC_Final.jpg,False,none
