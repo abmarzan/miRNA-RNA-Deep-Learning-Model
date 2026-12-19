@@ -52,7 +52,9 @@ SeedScope provides a reproducible microRNA–target interaction-prioritization w
 
 The current workflow includes internal held-out evaluation, calibration/agreement diagnostics, and deployable inference through a web interface. RNA/protein-relevant inputs can be handled through AA-to-NT back-translation and optional PDB/mmCIF context; however, this should not be interpreted as a separately validated RNA–protein binding-affinity model.
 
-A related manuscript has been submitted for peer review.
+> **Status:** This repository is under active development. Code, documentation and model files are being updated and may change between releases.
+
+The related article is published in *Computational Biology and Chemistry* (2027): [https://doi.org/10.1016/j.compbiolchem.2026.109671](https://doi.org/10.1016/j.compbiolchem.2026.109671)
 
 
 -----
@@ -197,7 +199,7 @@ The repository is organized for clarity and reproducibility. Scripts generate th
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/aamarzan/miRNA-RNA-Deep-Learning-Model.git](https://github.com/aamarzan/miRNA-RNA-Deep-Learning-Model.git)
+    git clone https://github.com/abmarzan/miRNA-RNA-Deep-Learning-Model.git
     cd miRNA-RNA-Deep-Learning-Model
     ```
 2.  **Create and Activate a Virtual Environment (Recommended):**
@@ -297,7 +299,7 @@ Future work will focus on external validation, source-aware and family/target-aw
 
 A web interface is available for exploratory candidate prioritization.
 
-🌐 **Access the web tool here: [https://aamarzan.com/mirna](https://aamarzan.com/mirna)**
+🌐 **Access the web tool here: [https://marzan.org/seedscope](https://marzan.org/seedscope)**
 
 **Important:** Tool outputs are empirical interaction-strength/prioritization scores for computational ranking. They should not be interpreted as biochemical binding constants, experimentally validated binding affinities, or proof of molecular interaction.
 
@@ -305,11 +307,15 @@ A web interface is available for exploratory candidate prioritization.
 
 ## Citing this Work
 
-If you use this project, code, or methodology in your research, please cite the GitHub repository. A full manuscript citation will be added if/when the related manuscript is published.
+If you use this project, code, or methodology in your research, please cite the article:
+
+Al Marzan, A., Shahi, S., Maliha, A., & Hasan, Z. (2027). SeedScope: A competitor-aware deep learning framework for microRNA target ranking, validated on viral genomes. *Computational Biology and Chemistry*, 127, 109671. https://doi.org/10.1016/j.compbiolchem.2026.109671
+
+You may also cite the repository:
 
 ### Citing the Repository
 
-Al Marzan, A. (2025). SeedScope: A MicroRNA–Target Interaction-Prioritization Framework. GitHub. https://github.com/aamarzan/miRNA-RNA-Deep-Learning-Model
+Al Marzan, A. (2025). SeedScope: A MicroRNA–Target Interaction-Prioritization Framework. GitHub. https://github.com/abmarzan/miRNA-RNA-Deep-Learning-Model
 
 <details>
 <summary>BibTeX Format</summary>
@@ -321,7 +327,7 @@ Al Marzan, A. (2025). SeedScope: A MicroRNA–Target Interaction-Prioritization 
   year = {2025},
   publisher = {GitHub},
   journal = {GitHub repository},
-  howpublished = {\url{https://github.com/aamarzan/miRNA-RNA-Deep-Learning-Model}}
+  howpublished = {\url{https://github.com/abmarzan/miRNA-RNA-Deep-Learning-Model}}
 }
 ```
 </details>
